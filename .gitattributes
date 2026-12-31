@@ -1,0 +1,5 @@
+*.pdf binary
+*.jpg binary
+*.png binary
+*.ino text eol=crlf
+*.cmd text eol=crlf
