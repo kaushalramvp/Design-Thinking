@@ -1,0 +1,1 @@
+self.addEventListener("notificationclick",event=>{event.notification.close();event.waitUntil(clients.matchAll({type:"window",includeUncontrolled:true}).then(windows=>{for(const w of windows){if("focus" in w)return w.focus();}return clients.openWindow("/");}));});
