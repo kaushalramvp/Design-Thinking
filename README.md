@@ -78,4 +78,4 @@ The [measurement worksheet](Dataset/Experimental-Readings.csv) is blank pending 
 
 The project supports **SDG 6, Clean Water and Sanitation**, by giving operators an earlier opportunity to stop overflow. Future work includes a moisture-resistant sensor, repeatable calibration trials and verification of the audible alert.
 
-The [research paper](Documentation/Research-Paper.pdf) documents an earlier prototype stage. The update on page 12 records the current buzzer behaviour, archived sketch and expanded software tests.
+The [research paper](Documentation/Research-Paper.pdf) includes the repository link on page 10, test results on page 11 and a photograph of the prototype on page 12. The LCD shows 50% and NORMAL during the demonstration.
